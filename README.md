@@ -342,7 +342,7 @@ Support the development and server costs:
 </p>
 
 <p align="center">
-  <a href="https://www.tiktok.com/@sankanime">
+  <a href="https://www.tiktok.com/@sankanimee">
     <img src="https://img.shields.io/badge/TikTok-%23000000.svg?style=for-the-badge&logo=TikTok&logoColor=white" />
   </a>
   <a href="https://www.facebook.com/sankanime34">
